@@ -103,7 +103,7 @@ struct SettingsView: View {
                 HStack {
                     Text("Translate Selection")
                     Spacer()
-                    Text("⌥R").foregroundColor(.secondary)
+                    Text("⌥D").foregroundColor(.secondary)
                 }
                 HStack {
                     Text("OCR + Translate")

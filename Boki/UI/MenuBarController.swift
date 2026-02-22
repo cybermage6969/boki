@@ -27,7 +27,7 @@ final class MenuBarController {
         }
 
         let menu = NSMenu()
-        menu.addItem(withTitle: "Translate Selection (⌥R)", action: nil, keyEquivalent: "")
+        menu.addItem(withTitle: "Translate Selection (⌥D)", action: nil, keyEquivalent: "")
             .isEnabled = false
         menu.addItem(withTitle: "OCR Translate (⌥S)", action: nil, keyEquivalent: "")
             .isEnabled = false

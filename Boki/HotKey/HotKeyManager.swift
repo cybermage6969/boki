@@ -6,18 +6,18 @@ protocol HotKeyManagerDelegate: AnyObject {
 }
 
 /// Registers global hotkeys using Carbon RegisterEventHotKey.
-/// Option+R → .selectedText  (keyCode 0x0F, kVK_ANSI_R)
+/// Option+D → .selectedText  (keyCode 0x02, kVK_ANSI_D)
 /// Option+S → .ocr           (keyCode 0x01, kVK_ANSI_S)
 final class HotKeyManager {
 
     weak var delegate: HotKeyManagerDelegate?
 
-    private var hotKeyRefR: EventHotKeyRef?
+    private var hotKeyRefD: EventHotKeyRef?
     private var hotKeyRefS: EventHotKeyRef?
     private var eventHandlerRef: EventHandlerRef?
 
     // Unique IDs for our hotkeys
-    private let idR = EventHotKeyID(signature: fourCharCode("BKR1"), id: 1)
+    private let idD = EventHotKeyID(signature: fourCharCode("BKD1"), id: 1)
     private let idS = EventHotKeyID(signature: fourCharCode("BKS1"), id: 2)
 
     init(delegate: HotKeyManagerDelegate) {
@@ -40,17 +40,17 @@ final class HotKeyManager {
             &eventHandlerRef
         )
 
-        // Option+R  (kVK_ANSI_R = 0x0F)
-        var idRCopy = idR
-        RegisterEventHotKey(UInt32(kVK_ANSI_R),
+        // Option+D  (kVK_ANSI_D = 0x02)
+        let idDCopy = idD
+        RegisterEventHotKey(UInt32(kVK_ANSI_D),
                             UInt32(optionKey),
-                            idRCopy,
+                            idDCopy,
                             GetApplicationEventTarget(),
                             0,
-                            &hotKeyRefR)
+                            &hotKeyRefD)
 
         // Option+S  (kVK_ANSI_S = 0x01)
-        var idSCopy = idS
+        let idSCopy = idS
         RegisterEventHotKey(UInt32(kVK_ANSI_S),
                             UInt32(optionKey),
                             idSCopy,
@@ -60,10 +60,10 @@ final class HotKeyManager {
     }
 
     func unregister() {
-        if let ref = hotKeyRefR { UnregisterEventHotKey(ref) }
+        if let ref = hotKeyRefD { UnregisterEventHotKey(ref) }
         if let ref = hotKeyRefS { UnregisterEventHotKey(ref) }
         if let ref = eventHandlerRef { RemoveEventHandler(ref) }
-        hotKeyRefR = nil
+        hotKeyRefD = nil
         hotKeyRefS = nil
         eventHandlerRef = nil
     }
@@ -75,7 +75,7 @@ final class HotKeyManager {
         DispatchQueue.main.async { [weak self] in
             guard let self else { return }
             switch id {
-            case self.idR.id: self.delegate?.hotKeyManagerDidTrigger(.selectedText)
+            case self.idD.id: self.delegate?.hotKeyManagerDidTrigger(.selectedText)
             case self.idS.id: self.delegate?.hotKeyManagerDidTrigger(.ocr)
             default: break
             }

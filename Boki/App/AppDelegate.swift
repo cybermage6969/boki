@@ -66,7 +66,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 return
             }
             guard let text = await SelectedTextCapture.capture(), !text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
-                showErrorAlert("No text selected", message: "Please select some text before pressing Option+R.")
+                showErrorAlert("No text selected", message: "Please select some text before pressing Option+D.")
                 return
             }
             sourceText = text
@@ -145,7 +145,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         alert.informativeText = """
 Boki uses two system permissions:
 
-• Accessibility — to read selected text without copying (Option+R)
+• Accessibility — to read selected text without copying (Option+D)
 • Screen Recording — to capture screen regions for OCR (Option+S)
 
 A system dialog will appear next to grant Accessibility access.

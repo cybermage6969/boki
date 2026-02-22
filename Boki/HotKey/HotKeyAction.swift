@@ -1,4 +1,4 @@
 enum HotKeyAction {
-    case selectedText   // Option+R
+    case selectedText   // Option+D
     case ocr            // Option+S
 }

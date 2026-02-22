@@ -13,18 +13,24 @@ enum KeychainHelper {
     static func save(_ value: String, service: String) -> Bool {
         guard let data = value.data(using: .utf8) else { return false }
 
-        // Delete existing entry first
-        delete(service: service)
+        // Delete any existing item first (ignore error if it doesn't exist)
+        let deleteQuery: [String: Any] = [
+            kSecClass as String:       kSecClassGenericPassword,
+            kSecAttrService as String: service,
+            kSecAttrAccount as String: "apikey",
+            kSecUseDataProtectionKeychain as String: true
+        ]
+        SecItemDelete(deleteQuery as CFDictionary)
 
-        let query: [String: Any] = [
+        let addQuery: [String: Any] = [
             kSecClass as String:       kSecClassGenericPassword,
             kSecAttrService as String: service,
             kSecAttrAccount as String: "apikey",
             kSecValueData as String:   data,
-            kSecAttrAccessible as String: kSecAttrAccessibleWhenUnlockedThisDeviceOnly
+            kSecUseDataProtectionKeychain as String: true
         ]
 
-        return SecItemAdd(query as CFDictionary, nil) == errSecSuccess
+        return SecItemAdd(addQuery as CFDictionary, nil) == errSecSuccess
     }
 
     // MARK: - Load
@@ -34,8 +40,9 @@ enum KeychainHelper {
             kSecClass as String:       kSecClassGenericPassword,
             kSecAttrService as String: service,
             kSecAttrAccount as String: "apikey",
-            kSecReturnData as String:  true,
-            kSecMatchLimit as String:  kSecMatchLimitOne
+            kSecReturnData as String:  kCFBooleanTrue!,
+            kSecMatchLimit as String:  kSecMatchLimitOne,
+            kSecUseDataProtectionKeychain as String: true
         ]
 
         var result: AnyObject?
@@ -53,7 +60,8 @@ enum KeychainHelper {
         let query: [String: Any] = [
             kSecClass as String:       kSecClassGenericPassword,
             kSecAttrService as String: service,
-            kSecAttrAccount as String: "apikey"
+            kSecAttrAccount as String: "apikey",
+            kSecUseDataProtectionKeychain as String: true
         ]
         return SecItemDelete(query as CFDictionary) == errSecSuccess
     }
