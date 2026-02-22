@@ -51,6 +51,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     // MARK: - Translation flow
 
     func handleHotKey(_ action: HotKeyAction) {
+        // Dismiss any existing result panel before starting a new translation
+        resultPanel?.orderOut(nil)
         Task {
             await performTranslation(for: action)
         }
