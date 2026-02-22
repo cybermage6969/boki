@@ -13,24 +13,17 @@ enum KeychainHelper {
     static func save(_ value: String, service: String) -> Bool {
         guard let data = value.data(using: .utf8) else { return false }
 
-        // Delete any existing item first (ignore error if it doesn't exist)
-        let deleteQuery: [String: Any] = [
+        // Delete existing entry first (OK if it doesn't exist)
+        delete(service: service)
+
+        let query: [String: Any] = [
             kSecClass as String:       kSecClassGenericPassword,
             kSecAttrService as String: service,
             kSecAttrAccount as String: "apikey",
-            kSecUseDataProtectionKeychain as String: true
-        ]
-        SecItemDelete(deleteQuery as CFDictionary)
-
-        let addQuery: [String: Any] = [
-            kSecClass as String:       kSecClassGenericPassword,
-            kSecAttrService as String: service,
-            kSecAttrAccount as String: "apikey",
-            kSecValueData as String:   data,
-            kSecUseDataProtectionKeychain as String: true
+            kSecValueData as String:   data
         ]
 
-        return SecItemAdd(addQuery as CFDictionary, nil) == errSecSuccess
+        return SecItemAdd(query as CFDictionary, nil) == errSecSuccess
     }
 
     // MARK: - Load
@@ -41,8 +34,7 @@ enum KeychainHelper {
             kSecAttrService as String: service,
             kSecAttrAccount as String: "apikey",
             kSecReturnData as String:  kCFBooleanTrue!,
-            kSecMatchLimit as String:  kSecMatchLimitOne,
-            kSecUseDataProtectionKeychain as String: true
+            kSecMatchLimit as String:  kSecMatchLimitOne
         ]
 
         var result: AnyObject?
@@ -60,8 +52,7 @@ enum KeychainHelper {
         let query: [String: Any] = [
             kSecClass as String:       kSecClassGenericPassword,
             kSecAttrService as String: service,
-            kSecAttrAccount as String: "apikey",
-            kSecUseDataProtectionKeychain as String: true
+            kSecAttrAccount as String: "apikey"
         ]
         return SecItemDelete(query as CFDictionary) == errSecSuccess
     }

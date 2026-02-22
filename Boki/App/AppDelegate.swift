@@ -93,7 +93,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             let translated = try await translator.translate(sourceText)
             showResultPanel(original: sourceText, translation: translated, isLoading: false)
         } catch TranslationError.missingAPIKey {
-            showResultPanel(original: sourceText, translation: "⚠️ API key not configured. Open Settings to add your API key.", isLoading: false)
+            let providerName = AppSettings.shared.translationProvider.displayName
+            showResultPanel(original: sourceText, translation: "⚠️ \(providerName) API key not configured. Open Settings → select \(providerName) as provider and add its API key.", isLoading: false)
         } catch {
             showResultPanel(original: sourceText, translation: "⚠️ Translation failed: \(error.localizedDescription)", isLoading: false)
         }
