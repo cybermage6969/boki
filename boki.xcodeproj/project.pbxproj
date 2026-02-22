@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1227B63E03E3491CB41905AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7E3DBE26164E428AA0A05C9E /* Assets.xcassets */; };
+		2735146AD4DF44CAAF63D2FE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D130C379F134A7DADAF9ECE /* KeychainHelper.swift */; };
+		3C13202983EA431796ED5E26 /* ScreenRegionSelector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195D20ED58B84F2EAA736A1A /* ScreenRegionSelector.swift */; };
+		463D9ED4EB8046FE94BD7D93 /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A52648337EC468894522F53 /* PermissionsManager.swift */; };
+		49B6764E04BC43ADA9C05362 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B801E56E00344339BA6A382C /* SettingsView.swift */; };
+		5AEEA097C6324A3093ED331E /* Vision.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 64FA802D3E84421282C47231 /* Vision.framework */; };
+		6FCEF6554F22409F9302CEE7 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9315F931FF684F88833856C8 /* AppSettings.swift */; };
+		74DD87816A36434A8FDCC15B /* HotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB0177D2356743439983F924 /* HotKeyManager.swift */; };
+		788420F9960A4535A5B9D92E /* MenuBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1C5E64B34E4AEBA32C27A1 /* MenuBarController.swift */; };
+		7E7D280876B64C58A7AE9B15 /* ResultPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1799312AB37C4E0E9F473632 /* ResultPanelView.swift */; };
+		960703A5D3B44F0DB941BA2A /* TranslatorFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BFB41A3844443C1BA6A6B5A /* TranslatorFactory.swift */; };
+		9898C4DCA17D49F9B333506E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B22577075416412281BFAB12 /* AppDelegate.swift */; };
+		A802196AA0114696BDCD7050 /* SettingsWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBB8441CF234BF49D53A4F1 /* SettingsWindowController.swift */; };
+		ADDFF243E4654D929EAE0A1B /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5001F1A6EDED4D47902BEB1B /* Carbon.framework */; };
+		B8BCD8B1D969473FA0A7F6F4 /* SelectedTextCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74983324EE0D4AC198AF0C06 /* SelectedTextCapture.swift */; };
+		BB11111111111111BBBBBBBB /* DeepLService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11111111111111AAAAAAAA /* DeepLService.swift */; };
+		BB22222222222222BBBBBBBB /* ClaudeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA22222222222222AAAAAAAA /* ClaudeService.swift */; };
+		BB33333333333333BBBBBBBB /* GoogleTranslateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA33333333333333AAAAAAAA /* GoogleTranslateService.swift */; };
+		BBEA762EDB1E4848B582D5B8 /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AFE32F7CA9D42FF83EE8E98 /* ScreenCaptureKit.framework */; settings = {ATTRIBUTES = (Weak, ); }; };
+		BC96F284D88E495F88DCA78B /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18EF9BFB0E0E427CAFE45C38 /* ApplicationServices.framework */; };
+		C1BECA7DDA934A05AC6D9D84 /* OCREngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8CA9C2B20F4A7385D2DB40 /* OCREngine.swift */; };
+		CE53FDEFFD9345F4BD603BDC /* HotKeyAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0AC6B92ADC3456DAA3E0FAE /* HotKeyAction.swift */; };
+		DA506C606E5447C6B35EDAD4 /* ResultPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 887796EF767F40699487AF62 /* ResultPanel.swift */; };
+		DF8C4576887046FBBFBCB836 /* BokiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A18A18243C44B89EC118A3 /* BokiApp.swift */; };
+		F1545BD3177D4CFBBD02067F /* RegionSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 535E565947A9458AA2229FBD /* RegionSelectorView.swift */; };
+		F4E8342111734BAA88733A02 /* TranslationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6B285218D5415096B7E60F /* TranslationService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0AFE32F7CA9D42FF83EE8E98 /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		0BFB41A3844443C1BA6A6B5A /* TranslatorFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslatorFactory.swift; sourceTree = "<group>"; };
+		1799312AB37C4E0E9F473632 /* ResultPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultPanelView.swift; sourceTree = "<group>"; };
+		18EF9BFB0E0E427CAFE45C38 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		195D20ED58B84F2EAA736A1A /* ScreenRegionSelector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenRegionSelector.swift; sourceTree = "<group>"; };
+		1F6B285218D5415096B7E60F /* TranslationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranslationService.swift; sourceTree = "<group>"; };
+		2A52648337EC468894522F53 /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
+		36A18A18243C44B89EC118A3 /* BokiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BokiApp.swift; sourceTree = "<group>"; };
+		5001F1A6EDED4D47902BEB1B /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		535E565947A9458AA2229FBD /* RegionSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionSelectorView.swift; sourceTree = "<group>"; };
+		5EBB8441CF234BF49D53A4F1 /* SettingsWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindowController.swift; sourceTree = "<group>"; };
+		64FA802D3E84421282C47231 /* Vision.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Vision.framework; path = System/Library/Frameworks/Vision.framework; sourceTree = SDKROOT; };
+		74983324EE0D4AC198AF0C06 /* SelectedTextCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectedTextCapture.swift; sourceTree = "<group>"; };
+		7E3DBE26164E428AA0A05C9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		887796EF767F40699487AF62 /* ResultPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultPanel.swift; sourceTree = "<group>"; };
+		8A8CA9C2B20F4A7385D2DB40 /* OCREngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCREngine.swift; sourceTree = "<group>"; };
+		8C1C5E64B34E4AEBA32C27A1 /* MenuBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarController.swift; sourceTree = "<group>"; };
+		8D130C379F134A7DADAF9ECE /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		9315F931FF684F88833856C8 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		AA11111111111111AAAAAAAA /* DeepLService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepLService.swift; sourceTree = "<group>"; };
+		AA22222222222222AAAAAAAA /* ClaudeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeService.swift; sourceTree = "<group>"; };
+		AA33333333333333AAAAAAAA /* GoogleTranslateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleTranslateService.swift; sourceTree = "<group>"; };
+		AA44444444444444AAAAAAAA /* boki.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = boki.entitlements; sourceTree = "<group>"; };
+		AC6FD02A1A6A4D47B0000B31 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B22577075416412281BFAB12 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		B801E56E00344339BA6A382C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C0AC6B92ADC3456DAA3E0FAE /* HotKeyAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyAction.swift; sourceTree = "<group>"; };
+		DB0177D2356743439983F924 /* HotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeyManager.swift; sourceTree = "<group>"; };
+		ED5A990BDD3841FF914F85EA /* Boki.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Boki.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0CDA76DF3F3540E59A91FE10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADDFF243E4654D929EAE0A1B /* Carbon.framework in Frameworks */,
+				5AEEA097C6324A3093ED331E /* Vision.framework in Frameworks */,
+				BBEA762EDB1E4848B582D5B8 /* ScreenCaptureKit.framework in Frameworks */,
+				BC96F284D88E495F88DCA78B /* ApplicationServices.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0AC94013A48D435D9200CB00 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				9315F931FF684F88833856C8 /* AppSettings.swift */,
+				8D130C379F134A7DADAF9ECE /* KeychainHelper.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		18801833901749829406D118 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				5EBB8441CF234BF49D53A4F1 /* SettingsWindowController.swift */,
+				B801E56E00344339BA6A382C /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		46D1A10874AB4021B0775387 /* TextCapture */ = {
+			isa = PBXGroup;
+			children = (
+				74983324EE0D4AC198AF0C06 /* SelectedTextCapture.swift */,
+			);
+			path = TextCapture;
+			sourceTree = "<group>";
+		};
+		4D3655BD589546CBB6F3070F /* HotKey */ = {
+			isa = PBXGroup;
+			children = (
+				DB0177D2356743439983F924 /* HotKeyManager.swift */,
+				C0AC6B92ADC3456DAA3E0FAE /* HotKeyAction.swift */,
+			);
+			path = HotKey;
+			sourceTree = "<group>";
+		};
+		4F1A844908F54974A57216DD /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				C3A0975CADEF484DA94C5866 /* ResultPanel */,
+				18801833901749829406D118 /* Settings */,
+				8C1C5E64B34E4AEBA32C27A1 /* MenuBarController.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		5296E85EAA334596A0A00E8B /* Translation */ = {
+			isa = PBXGroup;
+			children = (
+				1F6B285218D5415096B7E60F /* TranslationService.swift */,
+				AA11111111111111AAAAAAAA /* DeepLService.swift */,
+				AA22222222222222AAAAAAAA /* ClaudeService.swift */,
+				AA33333333333333AAAAAAAA /* GoogleTranslateService.swift */,
+				0BFB41A3844443C1BA6A6B5A /* TranslatorFactory.swift */,
+			);
+			path = Translation;
+			sourceTree = "<group>";
+		};
+		598DDAAFF38546A3824BEF9F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7E3DBE26164E428AA0A05C9E /* Assets.xcassets */,
+				AC6FD02A1A6A4D47B0000B31 /* Info.plist */,
+				AA44444444444444AAAAAAAA /* boki.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5AE4C334208240D89AE7B06F = {
+			isa = PBXGroup;
+			children = (
+				AA00000000000000000000001 /* Boki */,
+				C3D525E33DA746199E9EDB79 /* Frameworks */,
+				C6F7541D93954D9EAA6A0D36 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7B4AB003E24D419FA0FE3F98 /* OCR */ = {
+			isa = PBXGroup;
+			children = (
+				195D20ED58B84F2EAA736A1A /* ScreenRegionSelector.swift */,
+				535E565947A9458AA2229FBD /* RegionSelectorView.swift */,
+				8A8CA9C2B20F4A7385D2DB40 /* OCREngine.swift */,
+			);
+			path = OCR;
+			sourceTree = "<group>";
+		};
+		AA00000000000000000000001 /* Boki */ = {
+			isa = PBXGroup;
+			children = (
+				CD55D0616D074EEF82FD968E /* App */,
+				4D3655BD589546CBB6F3070F /* HotKey */,
+				7B4AB003E24D419FA0FE3F98 /* OCR */,
+				46D1A10874AB4021B0775387 /* TextCapture */,
+				5296E85EAA334596A0A00E8B /* Translation */,
+				4F1A844908F54974A57216DD /* UI */,
+				B8DAEB69F5EB48F68601177A /* Permissions */,
+				0AC94013A48D435D9200CB00 /* Persistence */,
+				598DDAAFF38546A3824BEF9F /* Resources */,
+			);
+			path = Boki;
+			sourceTree = "<group>";
+		};
+		B8DAEB69F5EB48F68601177A /* Permissions */ = {
+			isa = PBXGroup;
+			children = (
+				2A52648337EC468894522F53 /* PermissionsManager.swift */,
+			);
+			path = Permissions;
+			sourceTree = "<group>";
+		};
+		C3A0975CADEF484DA94C5866 /* ResultPanel */ = {
+			isa = PBXGroup;
+			children = (
+				887796EF767F40699487AF62 /* ResultPanel.swift */,
+				1799312AB37C4E0E9F473632 /* ResultPanelView.swift */,
+			);
+			path = ResultPanel;
+			sourceTree = "<group>";
+		};
+		C3D525E33DA746199E9EDB79 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5001F1A6EDED4D47902BEB1B /* Carbon.framework */,
+				64FA802D3E84421282C47231 /* Vision.framework */,
+				0AFE32F7CA9D42FF83EE8E98 /* ScreenCaptureKit.framework */,
+				18EF9BFB0E0E427CAFE45C38 /* ApplicationServices.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		C6F7541D93954D9EAA6A0D36 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ED5A990BDD3841FF914F85EA /* Boki.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CD55D0616D074EEF82FD968E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				36A18A18243C44B89EC118A3 /* BokiApp.swift */,
+				B22577075416412281BFAB12 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AC38906F0944BB48345AB89 /* boki */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FEAE3067897C465F959E86FA /* Build configuration list for PBXNativeTarget "boki" */;
+			buildPhases = (
+				A7B36ADC2DAD4CF79C79331D /* Sources */,
+				0CDA76DF3F3540E59A91FE10 /* Frameworks */,
+				EE687B28CD724D7F8E8E74BB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = boki;
+			packageProductDependencies = (
+			);
+			productName = Boki;
+			productReference = ED5A990BDD3841FF914F85EA /* Boki.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		30CD4F2122014177B579EE1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 285606B4BBF74AACA9752521 /* Build configuration list for PBXProject "boki" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5AE4C334208240D89AE7B06F;
+			productRefGroup = C6F7541D93954D9EAA6A0D36 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AC38906F0944BB48345AB89 /* boki */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE687B28CD724D7F8E8E74BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1227B63E03E3491CB41905AE /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A7B36ADC2DAD4CF79C79331D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF8C4576887046FBBFBCB836 /* BokiApp.swift in Sources */,
+				9898C4DCA17D49F9B333506E /* AppDelegate.swift in Sources */,
+				74DD87816A36434A8FDCC15B /* HotKeyManager.swift in Sources */,
+				CE53FDEFFD9345F4BD603BDC /* HotKeyAction.swift in Sources */,
+				3C13202983EA431796ED5E26 /* ScreenRegionSelector.swift in Sources */,
+				F1545BD3177D4CFBBD02067F /* RegionSelectorView.swift in Sources */,
+				C1BECA7DDA934A05AC6D9D84 /* OCREngine.swift in Sources */,
+				B8BCD8B1D969473FA0A7F6F4 /* SelectedTextCapture.swift in Sources */,
+				F4E8342111734BAA88733A02 /* TranslationService.swift in Sources */,
+				BB11111111111111BBBBBBBB /* DeepLService.swift in Sources */,
+				BB22222222222222BBBBBBBB /* ClaudeService.swift in Sources */,
+				BB33333333333333BBBBBBBB /* GoogleTranslateService.swift in Sources */,
+				960703A5D3B44F0DB941BA2A /* TranslatorFactory.swift in Sources */,
+				DA506C606E5447C6B35EDAD4 /* ResultPanel.swift in Sources */,
+				7E7D280876B64C58A7AE9B15 /* ResultPanelView.swift in Sources */,
+				A802196AA0114696BDCD7050 /* SettingsWindowController.swift in Sources */,
+				49B6764E04BC43ADA9C05362 /* SettingsView.swift in Sources */,
+				788420F9960A4535A5B9D92E /* MenuBarController.swift in Sources */,
+				463D9ED4EB8046FE94BD7D93 /* PermissionsManager.swift in Sources */,
+				6FCEF6554F22409F9302CEE7 /* AppSettings.swift in Sources */,
+				2735146AD4DF44CAAF63D2FE /* KeychainHelper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D3504BEC0314089ABCCB0FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Boki/Resources/boki.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "Boki/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.evan.boki";
+				PRODUCT_NAME = Boki;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2564547F08F946D88C5ED1BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_DECL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B078209A162F4423A77E7B23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "Boki/Resources/boki.entitlements";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = "Boki/Resources/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.evan.boki";
+				PRODUCT_NAME = Boki;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D4E1C91C563148C091CDEF87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_DECL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		285606B4BBF74AACA9752521 /* Build configuration list for PBXProject "boki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2564547F08F946D88C5ED1BD /* Debug */,
+				D4E1C91C563148C091CDEF87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FEAE3067897C465F959E86FA /* Build configuration list for PBXNativeTarget "boki" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B078209A162F4423A77E7B23 /* Debug */,
+				0D3504BEC0314089ABCCB0FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 30CD4F2122014177B579EE1C /* Project object */;
+}
